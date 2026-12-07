@@ -1,0 +1,20 @@
+export const profile = {
+  name: "Vivek Joshi",
+  logo: "Vivek",
+  initials: "VJ",
+  role: "Full-Stack Developer",
+  location: "Delhi, India",
+  locality: "Delhi",
+  country: "India",
+  email: "vivekjo.dev@gmail.com",
+  phone: "+91-7536083814",
+  linkedin: "https://linkedin.com/in/vivekjoshi",
+  github: "https://github.com/vivekjoshi873",
+  avatar: "/avatar.jpg",
+  resume: "/Vivek_Resume.pdf",
+  about: [
+    "I'm Vivek Joshi, a Full-Stack Developer who turns ideas into fast, well-built products, from polished React and Next.js interfaces to the APIs behind them.",
+    "I build with TypeScript, Next.js, Node.js and FastAPI, and add AI to products through LLM APIs, real-time voice agents and automated workflows.",
+    "Currently at Big Feathers. Open to opportunities where I can contribute to a team, keep growing as an engineer and ship products that matter.",
+  ],
+} as const;

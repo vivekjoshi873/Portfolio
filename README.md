@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vivek Joshi — Portfolio
 
-## Getting Started
+Personal site for Vivek Joshi, a full-stack developer. Dark-first layout with a light theme, a centered column, serif headings, and a command palette.
 
-First, run the development server:
+## Stack
+
+Next.js 15 (App Router), TypeScript, Tailwind CSS, Zustand, and Framer Motion.
+
+## Run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command | What it does |
+|---|---|
+| `npm run dev` | Dev server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | ESLint |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Content
 
-## Learn More
+All visible copy lives in `src/data`. Edit those files instead of hardcoding text in components.
 
-To learn more about Next.js, take a look at the following resources:
+| File | What it holds |
+|---|---|
+| `src/data/profile.ts` | Name, role, location, about, email, social links |
+| `src/data/skills.ts` | Skill groups and the marquee |
+| `src/data/experience.ts` | Roles and bullets |
+| `src/data/projects.ts` | Project cards |
+| `src/data/education.ts` | Degree |
+| `src/data/site.ts` | Nav labels, site URL, command palette text |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Replace before you ship
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `public/avatar.jpg` — profile photo. Until this file exists, the page shows the initials VJ.
+- `public/Vivek_Resume.pdf` — file opened by **View Resume**.
+- `live` and `github` in `src/data/projects.ts` for ReviewRadar and CryptoTrack.
+- `url` in `src/data/site.ts` — used for the canonical URL, sitemap, Open Graph, and JSON-LD.
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy on Vercel. The production site URL should match `url` in `src/data/site.ts`.
