@@ -8,7 +8,7 @@ export const profile = {
   country: "India",
   email: "vivekjo.dev@gmail.com",
   phone: "+91-7536083814",
-  linkedin: "https://linkedin.com/in/vivekjoshi",
+  linkedin: "https://www.linkedin.com/in/vivek-joshi-78b227274/",
   github: "https://github.com/vivekjoshi873",
   avatar: "/avatar.jpg",
   resume: "/Vivek_Resume.pdf",
