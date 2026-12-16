@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { MapPin } from "lucide-react";
 import { CornerDots, MarginHatch } from "@/components/layout/FrameMarks";
 import { Avatar } from "@/components/ui/Avatar";
+import { RoleCycle } from "@/components/ui/RoleCycle";
 import { profile } from "@/data/profile";
 import { site } from "@/data/site";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
@@ -37,9 +38,9 @@ export function ProfileRow({ hasAvatar }: { hasAvatar: boolean }) {
               <motion.h1 variants={rise} className="font-serif text-[48px] leading-none">
                 {profile.name}
               </motion.h1>
-              <motion.p variants={rise} className="mt-2 font-mono text-[13px] text-muted">
-                {profile.role}
-              </motion.p>
+              <motion.div variants={rise} className="mt-2">
+                <RoleCycle />
+              </motion.div>
             </motion.div>
             <p className="mt-3 flex items-center gap-1.5 font-mono text-[13px] text-muted">
               <MapPin className="size-3.5 shrink-0" aria-hidden />

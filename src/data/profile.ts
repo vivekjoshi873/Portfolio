@@ -3,6 +3,7 @@ export const profile = {
   logo: "Vivek",
   initials: "VJ",
   role: "Full-Stack Developer",
+  roles: ["Product Engineer", "Full-Stack Developer"],
   location: "Delhi, India",
   locality: "Delhi",
   country: "India",

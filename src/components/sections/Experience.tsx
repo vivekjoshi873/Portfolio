@@ -13,20 +13,20 @@ export function Experience() {
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: trackRef,
-    offset: ["start 0.85", "end 0.45"],
+    offset: ["start 0.8", "end 0.55"],
   });
   const scaleY = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
     <Section id="experience" title={site.sections.experience}>
       <div className="relative">
-        <div aria-hidden className="absolute top-2 bottom-2 left-[4px] w-px bg-border" />
+        <div aria-hidden className="absolute top-3 bottom-3 left-[2px] w-px bg-border" />
         <motion.div
           aria-hidden
           style={{ scaleY: reduce ? 1 : scaleY }}
-          className="absolute top-2 bottom-2 left-[4px] w-px origin-top bg-accent"
+          className="absolute top-3 bottom-3 left-[2px] w-px origin-top bg-accent"
         />
-        <ol ref={trackRef} className="flex flex-col gap-10">
+        <ol ref={trackRef} className="flex flex-col gap-14">
           {experience.map((role) => (
             <ExperienceItem key={`${role.company}-${role.title}`} role={role} />
           ))}
