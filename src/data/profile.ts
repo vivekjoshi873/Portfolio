@@ -11,7 +11,7 @@ export const profile = {
   phone: "+91-7536083814",
   linkedin: "https://www.linkedin.com/in/vivek-joshi-78b227274/",
   github: "https://github.com/vivekjoshi873",
-  avatar: "/avatar.jpg",
+  avatar: "/avatar.png",
   resume: "/Vivek_Resume.pdf",
   about: [
     "I'm Vivek Joshi, a Full-Stack Developer who turns ideas into fast, well-built products, from polished React and Next.js interfaces to the APIs behind them.",
