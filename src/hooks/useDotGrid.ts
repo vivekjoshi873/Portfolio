@@ -64,13 +64,16 @@ export function useDotGrid(
       const { width, height } = frame.getBoundingClientRect();
       context.clearRect(0, 0, width, height);
       const { base, accent } = readColors();
+      const now = reduce ? 0 : performance.now() * 0.001;
       for (let y = GAP / 2; y < height; y += GAP) {
         for (let x = GAP / 2; x < width; x += GAP) {
           const distance = Math.hypot(x - current.x, y - current.y);
           const influence = reduce ? 0 : Math.max(0, 1 - distance / RANGE);
-          context.fillStyle = influence > 0 ? mix(base, accent, influence) : base;
+          const wave = reduce ? 0 : (Math.sin(x * 0.045 + y * 0.03 - now * 1.15) + 1) / 2;
+          const amount = Math.min(1, influence + wave * 0.42 * (1 - influence * 0.85));
+          context.fillStyle = amount > 0 ? mix(base, accent, amount) : base;
           context.beginPath();
-          context.arc(x, y, (DOT / 2) * (1 + influence * 1.2), 0, Math.PI * 2);
+          context.arc(x, y, (DOT / 2) * (1 + amount * 1.2), 0, Math.PI * 2);
           context.fill();
         }
       }

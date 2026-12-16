@@ -17,6 +17,8 @@ export const site = {
     contact: "Contact",
   },
   resumeLabel: "View Resume",
+  bannerX: "x",
+  bannerY: "y",
   searchLabel: "Search",
   menuLabel: "Open menu",
   closeMenuLabel: "Close menu",

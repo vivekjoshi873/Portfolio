@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { CornerDots, MarginHatch } from "@/components/layout/FrameMarks";
+import { BannerCrosshair } from "@/components/sections/BannerCrosshair";
 import { profile } from "@/data/profile";
 import { site } from "@/data/site";
 import { useDotGrid } from "@/hooks/useDotGrid";
@@ -16,6 +17,7 @@ export function Banner() {
   return (
     <section ref={frameRef} className="relative aspect-[21/6] border-b border-border">
       <canvas ref={canvasRef} className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden />
+      <BannerCrosshair frameRef={frameRef} reduce={reduce} />
       <a
         href={profile.resume}
         target="_blank"
